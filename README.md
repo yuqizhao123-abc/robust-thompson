@@ -2,6 +2,8 @@
 
 **Yuqi Zhao** · [yuqi.zhao012@gmail.com](mailto:yuqi.zhao012@gmail.com) · Preprint
 
+[![Verify Theorem 1](https://github.com/yuqizhao123-abc/robust-thompson/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/yuqizhao123-abc/robust-thompson/actions/workflows/verify.yml)
+
 [**Read the preprint (PDF)**](paper/The-sharp-exponent-in-the-robust-Thompson-conjecture-for-alternating-groups.pdf) · [**Lean proof of Theorem 1**](Thompson/Main.lean) · [**Proof guide**](docs/Proof.md)
 
 We prove that for every fixed $\delta>0$ and all sufficiently large $n$, every conjugacy class $C$ of $A_n$ with $|C|\ge |A_n|^{3/4+\delta}$ satisfies $C^2\supseteq A_n\setminus\lbrace 1\rbrace$. This answers a question of [Keller, Lifshitz, Marmor and Sheinfeld](https://arxiv.org/pdf/2609.31453#page=3) about the optimal exponent.
