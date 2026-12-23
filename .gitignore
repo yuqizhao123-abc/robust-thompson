@@ -1,0 +1,8 @@
+.lake/
+*.olean
+*.ilean
+__pycache__/
+*.py[cod]
+.venv/
+product.json
+.DS_Store

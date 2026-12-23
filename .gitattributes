@@ -1,0 +1,6 @@
+*.lean text eol=lf
+*.py text eol=lf
+*.pdf binary
+*.json text eol=lf
+Thompson/Data/*.lean linguist-generated=true
+certs/witnesses.json linguist-generated=true
